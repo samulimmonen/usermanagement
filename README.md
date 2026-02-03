@@ -7,5 +7,5 @@ The app doesn't store any of the data anywhere so when refreshing the page the d
 #Setup
 
 1. Clone the repo
-2. Run command <npm install>
-3. Run command <npm run dev>
+2. Run command "npm install" to install dependencies
+3. Run command "npm run dev" to run the app
